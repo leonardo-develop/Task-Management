@@ -1,0 +1,55 @@
+body {
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Custom Styles for Task Manager App */
+input[type="checkbox"] {
+    accent-color: #4b17ba;
+    width: 1.25rem;
+    height: 1.25rem;
+    cursor: pointer;
+}
+
+/* Custom Styles for Task List Items */
+li {
+    transition: all 0.2s ease-in-out;
+}
+
+li:hover {
+    transform: translateY(-2px);
+}
+
+li.done {
+    opacity: 0.55;
+}
+
+li.done .task-title {
+    text-decoration: line-through;
+    color: #babec4;
+}
+
+/* Priority Badges Custom Styles */
+.priority-badge {
+    padding: 0.25rem 0.65rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.priority-badge.High {
+    background-color: rgba(28, 1, 1, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.priority-badge.Medium {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.priority-badge.Low {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}

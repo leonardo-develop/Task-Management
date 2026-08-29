@@ -1,0 +1,10 @@
+@TaskManager.API_HostAddress = http://localhost:5262
+##
+POST http://localhost:5262/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Finish the project report",
+  "priority": "High",
+  "isDone": false
+}
